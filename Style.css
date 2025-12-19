@@ -1,0 +1,423 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+    background-image: url(bg.png);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1450px, 100vw);
+    height: 650px;
+    position: relative;
+}
+
+.box {
+    height: 650px;
+    width: 100%;
+    opacity: 0.39;
+    background-color: black;
+    position: absolute;
+    top: 0;
+}
+
+nav {
+    max-width: 60vw;
+    display: flex;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+    height: 50px;
+}
+
+nav span img {
+    color: red;
+    width: 100px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+.btn {
+    margin: 0px 6px 0px 6px;
+    padding: 5px 10px 5px 10px;
+    cursor: pointer;
+}
+
+.btn-si {
+    background-color: red;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    position: relative;
+    z-index: 10;
+    gap: 23px;
+    height: calc(100% - 100px);
+}
+
+.hero> :nth-child(1) {
+    font-size: 40px;
+    font-weight: bolder;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-size: 22px;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-size: 25px;
+    text-align: center;
+}
+
+.hero-btn input {
+    width: 250px;
+    padding: 10px 20px 10px 5px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+.btn-red {
+    width: 125px;
+    padding: 10px 0px 10px 0px;
+    text-align: center;
+    background-color: red;
+    color: white;
+}
+
+.separation {
+    height: 7px;
+    background-color: rgb(46, 44, 44);
+    position: relative;
+    z-index: 20;
+    padding-top: 3px;
+}
+
+.section {
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    color: white;
+    align-items: center;
+    height: 400px;
+    position: relative;
+    background-color: black;
+}
+
+.secImg {
+    position: relative;
+}
+
+.secImg img {
+    width: 500px;
+    position: relative;
+    z-index: 10;
+}
+
+.secImg video {
+    position: absolute;
+    width: 450px;
+    right: 0px;
+    left: 30px;
+    top: 100px;
+}
+
+.section>div {
+    display: flex;
+    flex-direction: column;
+    padding: 34px 0px;
+}
+
+.section>div :nth-child(1) {
+    font-size: 46px;
+    font-weight: bolder;
+    padding: auto;
+}
+
+.section>div :nth-child(2) {
+    font-size: 22px;
+    padding: auto;
+}
+
+.faq {
+    min-height: 700px;
+    max-height: 800px;
+    position: relative;
+    background-color: black;
+    z-index: 10;
+    color: white;
+    padding: 35px;
+}
+
+.faq h2 {
+    font-size: 40px;
+    text-align: center;
+}
+
+.faqbox {
+    max-width: 900px;
+    margin: 15px auto;
+    background-color: rgba(128, 128, 128, 0.318);
+    padding: 15px 15px;
+    margin-top: 15px;
+    /* align-content: center;
+    display: flex;
+    flex-direction: column;  */
+    font-size: 22px;
+    transition: all 0.5s linear;
+}
+
+.material-symbols-outlined {
+    cursor: pointer;
+}
+
+.check {
+    display: none;
+}
+
+.faqbox label {
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+    align-items: center;
+    position: relative;
+}
+
+.answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.5s linear;
+    padding-left: 10px;
+}
+
+.faqbox input.check:checked~.answer {
+    max-height: 200px;
+    padding: 10px 0 10px 10px;
+}
+
+.faqbox label .material-symbols-outlined {
+    transition: transform 0.3s linear;
+}
+
+.faqbox input.check:checked+label .material-symbols-outlined {
+    transform: rotate(45deg);
+    /* + becomes × */
+}
+
+.end {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.end span {
+    font-size: 20px;
+    padding: 10px;
+    margin: 15px;
+}
+
+footer {
+    height: 300px;
+    background-color: black;
+    position: relative;
+    opacity: 10;
+    color: white;
+    padding: 15px;
+    margin: auto;
+}
+
+footer .questions {
+    padding: 34px 0;
+    padding-left: 120px;
+    font-size: 20px;
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    justify-content: space-evenly;
+    color: white;
+}
+
+.footer-item {
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    justify-content: space-evenly;
+    gap: 10px;
+}
+
+footer a {
+    font-size: 18px;
+    text-decoration: none;
+    color: white;
+}
+
+.last {
+    padding: 34px 0;
+    padding-left: 120px;
+}
+
+@media screen and (max-width: 1000px) {
+
+    nav {
+        max-width: 90vw;
+    }
+
+    .section {
+        flex-wrap: wrap;
+    }
+
+    .section>div :nth-child(1) {
+        font-size: 35px;
+        font-weight: bolder;
+    }
+
+    .section>div :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .secImg img {
+        width: 305px;
+        position: relative;
+        z-index: 10;
+    }
+
+    .fourth {
+        display: flex;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+    }
+
+    .fourth>div :nth-child(2) {
+        font-size: 14px;
+    }
+
+    .fourth .secImg img {
+        width: 250px;
+    }
+
+    .secImg video {
+        width: 250px;
+        position: absolute;
+        right: 0px;
+        top: 70px;
+        left: 30px;
+    }
+
+    .hero> :nth-child(1) {
+        font-size: 32px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .hero> :nth-child(3) {
+        font-size: 18px;
+    }
+
+    .hero-btn {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .faq h2 {
+        text-align: center;
+        font-size: 32px;
+    }
+
+    .faqbox input.check:checked~.answer {
+        max-height: 1200px;
+        padding: 10px 0 10px 10px;
+    }
+    .faq{
+        max-height: 2000px;
+    }
+    .faqbox {
+        min-width: 100px;
+        font-size: 18px;
+    }
+
+    footer {
+        max-width: 100vw;
+        padding: 75px 0;
+        min-height: 450px;
+    }
+
+    .footer-item {
+        align-items: center;
+    }
+
+    .footer {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .footer a {
+        font-size: 14px;
+        color: white;
+    }
+
+    .footer-item {
+        display: flex;
+        flex-direction: column;
+        gap: 23px;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    .section>div :nth-child(1) {
+        font-size: 22px;
+        font-weight: bolder;
+    }
+
+    .section>div :nth-child(2) {
+        font-size: 10px;
+    }
+
+    footer .questions {
+        padding: 8px 0;
+        padding-left: 12px;
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 305px){
+    .hero-btn input{
+        width: 100px;
+    }
+    .secImg img {
+        width: 150px;
+        position: relative;
+        z-index: 10;
+    }
+    .secImg video {
+        width: 130px;
+        position: absolute;
+        right: 0px;
+        top: 50px;
+        left: 10px;
+    }
+    .fourth .secImg img {
+        width: 100px;
+    }
+}
